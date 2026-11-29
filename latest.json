@@ -1,22 +1,22 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-11-28T15:27:06.819Z",
+  "captured_at": "2026-11-29T15:28:32.235Z",
   "source": "github-releases",
   "repo": "nucket/NekoAI",
   "totals": {
-    "all": 1561,
+    "all": 1572,
     "by_os": {
-      "linux": 488,
-      "windows": 849,
-      "macos": 224
+      "linux": 489,
+      "windows": 853,
+      "macos": 230
     },
     "by_arch": {
-      "x86_64": 1483,
-      "aarch64": 78
+      "x86_64": 1490,
+      "aarch64": 82
     },
     "by_version": {
-      "v0.3.9": 189,
-      "v0.3.8": 1110,
+      "v0.3.9": 199,
+      "v0.3.8": 1111,
       "v0.3.7": 41,
       "v0.3.6": 20,
       "v0.3.5": 22,
@@ -30,11 +30,11 @@
     },
     "by_format": {
       "rpm": 94,
-      "portable": 204,
-      "dmg": 224,
-      "appimage": 215,
+      "portable": 205,
+      "dmg": 230,
+      "appimage": 216,
       "deb": 179,
-      "nsis": 228,
+      "nsis": 231,
       "msi": 417
     }
   },
@@ -64,7 +64,7 @@
           "os": "macos",
           "arch": "aarch64",
           "format": "dmg",
-          "download_count": 21,
+          "download_count": 25,
           "size": 4670895
         },
         {
@@ -72,7 +72,7 @@
           "os": "linux",
           "arch": "x86_64",
           "format": "appimage",
-          "download_count": 48,
+          "download_count": 49,
           "size": 85252600
         },
         {
@@ -88,7 +88,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "nsis",
-          "download_count": 52,
+          "download_count": 55,
           "size": 2967618
         },
         {
@@ -96,7 +96,7 @@
           "os": "macos",
           "arch": "x86_64",
           "format": "dmg",
-          "download_count": 18,
+          "download_count": 20,
           "size": 4838437
         },
         {
@@ -126,7 +126,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "portable",
-          "download_count": 131,
+          "download_count": 132,
           "size": 4274967
         },
         {
