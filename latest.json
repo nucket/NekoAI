@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-03T07:05:44.670Z",
+  "captured_at": "2026-12-04T14:44:43.347Z",
   "source": "github-releases",
   "repo": "nucket/NekoAI",
   "totals": {
-    "all": 1622,
+    "all": 1628,
     "by_os": {
-      "linux": 502,
-      "windows": 881,
-      "macos": 239
+      "linux": 503,
+      "windows": 883,
+      "macos": 242
     },
     "by_arch": {
-      "x86_64": 1535,
-      "aarch64": 87
+      "x86_64": 1539,
+      "aarch64": 89
     },
     "by_version": {
-      "v0.3.9": 240,
+      "v0.3.9": 246,
       "v0.3.8": 1118,
       "v0.3.7": 41,
       "v0.3.6": 20,
@@ -31,10 +31,10 @@
     "by_format": {
       "rpm": 94,
       "portable": 213,
-      "dmg": 239,
-      "appimage": 229,
+      "dmg": 242,
+      "appimage": 230,
       "deb": 179,
-      "nsis": 251,
+      "nsis": 253,
       "msi": 417
     }
   },
@@ -64,7 +64,7 @@
           "os": "macos",
           "arch": "aarch64",
           "format": "dmg",
-          "download_count": 28,
+          "download_count": 30,
           "size": 4670895
         },
         {
@@ -72,7 +72,7 @@
           "os": "linux",
           "arch": "x86_64",
           "format": "appimage",
-          "download_count": 56,
+          "download_count": 57,
           "size": 85252600
         },
         {
@@ -88,7 +88,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "nsis",
-          "download_count": 75,
+          "download_count": 77,
           "size": 2967618
         },
         {
@@ -96,7 +96,7 @@
           "os": "macos",
           "arch": "x86_64",
           "format": "dmg",
-          "download_count": 23,
+          "download_count": 24,
           "size": 4838437
         },
         {
