@@ -1,41 +1,41 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-06T15:35:24.300Z",
+  "captured_at": "2026-12-07T19:08:11.308Z",
   "source": "github-releases",
   "repo": "nucket/NekoAI",
   "totals": {
-    "all": 1659,
+    "all": 1691,
     "by_os": {
-      "linux": 511,
-      "windows": 901,
-      "macos": 247
+      "linux": 521,
+      "windows": 918,
+      "macos": 252
     },
     "by_arch": {
-      "x86_64": 1567,
-      "aarch64": 92
+      "x86_64": 1596,
+      "aarch64": 95
     },
     "by_version": {
-      "v0.3.9": 265,
-      "v0.3.8": 1119,
-      "v0.3.7": 42,
-      "v0.3.6": 21,
-      "v0.3.5": 23,
-      "v0.3.4": 22,
-      "v0.3.3": 18,
-      "v0.3.2": 18,
-      "v0.3.1": 23,
-      "v0.3.0": 46,
-      "v0.2.0": 35,
-      "v0.1.0": 27
+      "v0.3.9": 283,
+      "v0.3.8": 1122,
+      "v0.3.7": 43,
+      "v0.3.6": 22,
+      "v0.3.5": 24,
+      "v0.3.4": 23,
+      "v0.3.3": 19,
+      "v0.3.2": 19,
+      "v0.3.1": 24,
+      "v0.3.0": 47,
+      "v0.2.0": 36,
+      "v0.1.0": 29
     },
     "by_format": {
-      "rpm": 95,
-      "portable": 214,
-      "dmg": 247,
-      "appimage": 235,
-      "deb": 181,
-      "nsis": 269,
-      "msi": 418
+      "rpm": 98,
+      "portable": 215,
+      "dmg": 252,
+      "appimage": 240,
+      "deb": 183,
+      "nsis": 273,
+      "msi": 430
     }
   },
   "releases": [
@@ -48,7 +48,7 @@
           "os": "linux",
           "arch": "x86_64",
           "format": "rpm",
-          "download_count": 6,
+          "download_count": 9,
           "size": 4707815
         },
         {
@@ -56,7 +56,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "portable",
-          "download_count": 46,
+          "download_count": 47,
           "size": 3985939
         },
         {
@@ -64,7 +64,7 @@
           "os": "macos",
           "arch": "aarch64",
           "format": "dmg",
-          "download_count": 33,
+          "download_count": 35,
           "size": 4670895
         },
         {
@@ -72,7 +72,7 @@
           "os": "linux",
           "arch": "x86_64",
           "format": "appimage",
-          "download_count": 62,
+          "download_count": 66,
           "size": 85252600
         },
         {
@@ -80,7 +80,7 @@
           "os": "linux",
           "arch": "x86_64",
           "format": "deb",
-          "download_count": 7,
+          "download_count": 9,
           "size": 4703422
         },
         {
@@ -88,7 +88,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "nsis",
-          "download_count": 82,
+          "download_count": 86,
           "size": 2967618
         },
         {
@@ -96,7 +96,7 @@
           "os": "macos",
           "arch": "x86_64",
           "format": "dmg",
-          "download_count": 26,
+          "download_count": 27,
           "size": 4838437
         },
         {
@@ -104,7 +104,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "msi",
-          "download_count": 3,
+          "download_count": 4,
           "size": 4243456
         }
       ]
@@ -134,7 +134,7 @@
           "os": "macos",
           "arch": "aarch64",
           "format": "dmg",
-          "download_count": 32,
+          "download_count": 33,
           "size": 4931929
         },
         {
@@ -166,7 +166,7 @@
           "os": "macos",
           "arch": "x86_64",
           "format": "dmg",
-          "download_count": 99,
+          "download_count": 100,
           "size": 5137595
         },
         {
@@ -174,7 +174,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "msi",
-          "download_count": 387,
+          "download_count": 388,
           "size": 4595712
         }
       ]
@@ -244,7 +244,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "msi",
-          "download_count": 10,
+          "download_count": 11,
           "size": 4603904
         }
       ]
@@ -314,7 +314,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "msi",
-          "download_count": 2,
+          "download_count": 3,
           "size": 4370432
         }
       ]
@@ -384,7 +384,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "msi",
-          "download_count": 1,
+          "download_count": 2,
           "size": 4370432
         }
       ]
@@ -454,7 +454,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "msi",
-          "download_count": 1,
+          "download_count": 2,
           "size": 4370432
         }
       ]
@@ -524,7 +524,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "msi",
-          "download_count": 2,
+          "download_count": 3,
           "size": 4362240
         }
       ]
@@ -594,7 +594,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "msi",
-          "download_count": 1,
+          "download_count": 2,
           "size": 4362240
         }
       ]
@@ -664,7 +664,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "msi",
-          "download_count": 1,
+          "download_count": 2,
           "size": 4362240
         }
       ]
@@ -734,7 +734,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "msi",
-          "download_count": 4,
+          "download_count": 5,
           "size": 4362240
         }
       ]
@@ -804,7 +804,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "msi",
-          "download_count": 3,
+          "download_count": 4,
           "size": 3944448
         }
       ]
@@ -834,7 +834,7 @@
           "os": "linux",
           "arch": "x86_64",
           "format": "appimage",
-          "download_count": 4,
+          "download_count": 5,
           "size": 81648120
         },
         {
@@ -866,7 +866,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "msi",
-          "download_count": 3,
+          "download_count": 4,
           "size": 3932160
         }
       ]
