@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-11T23:20:47.462Z",
+  "captured_at": "2026-12-12T22:01:18.572Z",
   "source": "github-releases",
   "repo": "nucket/NekoAI",
   "totals": {
-    "all": 1722,
+    "all": 1732,
     "by_os": {
       "linux": 530,
-      "windows": 936,
-      "macos": 256
+      "windows": 944,
+      "macos": 258
     },
     "by_arch": {
-      "x86_64": 1624,
-      "aarch64": 98
+      "x86_64": 1632,
+      "aarch64": 100
     },
     "by_version": {
-      "v0.3.9": 314,
-      "v0.3.8": 1122,
-      "v0.3.7": 43,
-      "v0.3.6": 22,
-      "v0.3.5": 24,
+      "v0.3.9": 316,
+      "v0.3.8": 1123,
+      "v0.3.7": 44,
+      "v0.3.6": 25,
+      "v0.3.5": 27,
       "v0.3.4": 23,
       "v0.3.3": 19,
       "v0.3.2": 19,
@@ -30,11 +30,11 @@
     },
     "by_format": {
       "rpm": 100,
-      "portable": 222,
-      "dmg": 256,
+      "portable": 225,
+      "dmg": 258,
       "appimage": 244,
       "deb": 186,
-      "nsis": 284,
+      "nsis": 289,
       "msi": 430
     }
   },
@@ -56,7 +56,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "portable",
-          "download_count": 54,
+          "download_count": 55,
           "size": 3985939
         },
         {
@@ -88,7 +88,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "nsis",
-          "download_count": 97,
+          "download_count": 98,
           "size": 2967618
         },
         {
@@ -158,7 +158,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "nsis",
-          "download_count": 141,
+          "download_count": 142,
           "size": 3181485
         },
         {
@@ -228,7 +228,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "nsis",
-          "download_count": 6,
+          "download_count": 7,
           "size": 3181525
         },
         {
@@ -266,7 +266,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "portable",
-          "download_count": 5,
+          "download_count": 6,
           "size": 4085326
         },
         {
@@ -274,7 +274,7 @@
           "os": "macos",
           "arch": "aarch64",
           "format": "dmg",
-          "download_count": 2,
+          "download_count": 3,
           "size": 4038604
         },
         {
@@ -298,7 +298,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "nsis",
-          "download_count": 4,
+          "download_count": 5,
           "size": 3437435
         },
         {
@@ -336,7 +336,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "portable",
-          "download_count": 5,
+          "download_count": 6,
           "size": 4085065
         },
         {
@@ -344,7 +344,7 @@
           "os": "macos",
           "arch": "aarch64",
           "format": "dmg",
-          "download_count": 2,
+          "download_count": 3,
           "size": 4037582
         },
         {
@@ -368,7 +368,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "nsis",
-          "download_count": 5,
+          "download_count": 6,
           "size": 3438187
         },
         {
