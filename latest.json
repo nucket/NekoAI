@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-15T01:28:56.577Z",
+  "captured_at": "2026-12-16T02:15:04.412Z",
   "source": "github-releases",
   "repo": "nucket/NekoAI",
   "totals": {
-    "all": 1739,
+    "all": 1790,
     "by_os": {
-      "linux": 533,
-      "windows": 948,
-      "macos": 258
+      "linux": 555,
+      "windows": 962,
+      "macos": 273
     },
     "by_arch": {
-      "x86_64": 1639,
-      "aarch64": 100
+      "x86_64": 1679,
+      "aarch64": 111
     },
     "by_version": {
-      "v0.3.9": 323,
+      "v0.3.9": 374,
       "v0.3.8": 1123,
       "v0.3.7": 44,
       "v0.3.6": 25,
@@ -29,12 +29,12 @@
       "v0.1.0": 29
     },
     "by_format": {
-      "rpm": 100,
-      "portable": 226,
-      "dmg": 258,
-      "appimage": 247,
-      "deb": 186,
-      "nsis": 292,
+      "rpm": 104,
+      "portable": 232,
+      "dmg": 273,
+      "appimage": 259,
+      "deb": 192,
+      "nsis": 300,
       "msi": 430
     }
   },
@@ -48,7 +48,7 @@
           "os": "linux",
           "arch": "x86_64",
           "format": "rpm",
-          "download_count": 11,
+          "download_count": 15,
           "size": 4707815
         },
         {
@@ -56,7 +56,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "portable",
-          "download_count": 56,
+          "download_count": 62,
           "size": 3985939
         },
         {
@@ -64,7 +64,7 @@
           "os": "macos",
           "arch": "aarch64",
           "format": "dmg",
-          "download_count": 38,
+          "download_count": 49,
           "size": 4670895
         },
         {
@@ -72,7 +72,7 @@
           "os": "linux",
           "arch": "x86_64",
           "format": "appimage",
-          "download_count": 73,
+          "download_count": 85,
           "size": 85252600
         },
         {
@@ -80,7 +80,7 @@
           "os": "linux",
           "arch": "x86_64",
           "format": "deb",
-          "download_count": 12,
+          "download_count": 18,
           "size": 4703422
         },
         {
@@ -88,7 +88,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "nsis",
-          "download_count": 101,
+          "download_count": 109,
           "size": 2967618
         },
         {
@@ -96,7 +96,7 @@
           "os": "macos",
           "arch": "x86_64",
           "format": "dmg",
-          "download_count": 28,
+          "download_count": 32,
           "size": 4838437
         },
         {
