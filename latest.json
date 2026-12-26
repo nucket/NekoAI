@@ -1,25 +1,25 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-25T13:38:32.478Z",
+  "captured_at": "2026-12-26T12:55:20.858Z",
   "source": "github-releases",
   "repo": "nucket/NekoAI",
   "totals": {
-    "all": 1849,
+    "all": 1856,
     "by_os": {
-      "linux": 576,
-      "windows": 988,
-      "macos": 285
+      "linux": 577,
+      "windows": 993,
+      "macos": 286
     },
     "by_arch": {
-      "x86_64": 1729,
-      "aarch64": 120
+      "x86_64": 1735,
+      "aarch64": 121
     },
     "by_version": {
-      "v0.3.9": 431,
+      "v0.3.9": 437,
       "v0.3.8": 1125,
       "v0.3.7": 44,
       "v0.3.6": 25,
-      "v0.3.5": 27,
+      "v0.3.5": 28,
       "v0.3.4": 23,
       "v0.3.3": 19,
       "v0.3.2": 19,
@@ -30,11 +30,11 @@
     },
     "by_format": {
       "rpm": 108,
-      "portable": 237,
-      "dmg": 285,
-      "appimage": 273,
+      "portable": 241,
+      "dmg": 286,
+      "appimage": 274,
       "deb": 195,
-      "nsis": 318,
+      "nsis": 319,
       "msi": 433
     }
   },
@@ -56,7 +56,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "portable",
-          "download_count": 67,
+          "download_count": 70,
           "size": 3985939
         },
         {
@@ -64,7 +64,7 @@
           "os": "macos",
           "arch": "aarch64",
           "format": "dmg",
-          "download_count": 57,
+          "download_count": 58,
           "size": 4670895
         },
         {
@@ -72,7 +72,7 @@
           "os": "linux",
           "arch": "x86_64",
           "format": "appimage",
-          "download_count": 99,
+          "download_count": 100,
           "size": 85252600
         },
         {
@@ -88,7 +88,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "nsis",
-          "download_count": 127,
+          "download_count": 128,
           "size": 2967618
         },
         {
@@ -336,7 +336,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "portable",
-          "download_count": 6,
+          "download_count": 7,
           "size": 4085065
         },
         {
