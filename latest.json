@@ -1,27 +1,27 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-27T13:06:44.836Z",
+  "captured_at": "2026-12-28T16:28:52.441Z",
   "source": "github-releases",
   "repo": "nucket/NekoAI",
   "totals": {
-    "all": 1870,
+    "all": 1877,
     "by_os": {
-      "linux": 587,
-      "windows": 997,
+      "linux": 591,
+      "windows": 1000,
       "macos": 286
     },
     "by_arch": {
-      "x86_64": 1749,
+      "x86_64": 1756,
       "aarch64": 121
     },
     "by_version": {
-      "v0.3.9": 451,
+      "v0.3.9": 456,
       "v0.3.8": 1125,
       "v0.3.7": 44,
-      "v0.3.6": 25,
+      "v0.3.6": 26,
       "v0.3.5": 28,
       "v0.3.4": 23,
-      "v0.3.3": 19,
+      "v0.3.3": 20,
       "v0.3.2": 19,
       "v0.3.1": 24,
       "v0.3.0": 47,
@@ -30,11 +30,11 @@
     },
     "by_format": {
       "rpm": 109,
-      "portable": 243,
+      "portable": 244,
       "dmg": 286,
-      "appimage": 282,
-      "deb": 196,
-      "nsis": 320,
+      "appimage": 284,
+      "deb": 198,
+      "nsis": 322,
       "msi": 434
     }
   },
@@ -56,7 +56,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "portable",
-          "download_count": 72,
+          "download_count": 73,
           "size": 3985939
         },
         {
@@ -72,7 +72,7 @@
           "os": "linux",
           "arch": "x86_64",
           "format": "appimage",
-          "download_count": 108,
+          "download_count": 109,
           "size": 85252600
         },
         {
@@ -80,7 +80,7 @@
           "os": "linux",
           "arch": "x86_64",
           "format": "deb",
-          "download_count": 22,
+          "download_count": 23,
           "size": 4703422
         },
         {
@@ -88,7 +88,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "nsis",
-          "download_count": 129,
+          "download_count": 131,
           "size": 2967618
         },
         {
@@ -290,7 +290,7 @@
           "os": "linux",
           "arch": "x86_64",
           "format": "deb",
-          "download_count": 2,
+          "download_count": 3,
           "size": 4811458
         },
         {
@@ -492,7 +492,7 @@
           "os": "linux",
           "arch": "x86_64",
           "format": "appimage",
-          "download_count": 4,
+          "download_count": 5,
           "size": 84433400
         },
         {
