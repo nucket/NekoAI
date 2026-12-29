@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-28T16:28:52.441Z",
+  "captured_at": "2026-12-29T14:56:31.426Z",
   "source": "github-releases",
   "repo": "nucket/NekoAI",
   "totals": {
-    "all": 1877,
+    "all": 1878,
     "by_os": {
       "linux": 591,
-      "windows": 1000,
+      "windows": 1001,
       "macos": 286
     },
     "by_arch": {
-      "x86_64": 1756,
+      "x86_64": 1757,
       "aarch64": 121
     },
     "by_version": {
-      "v0.3.9": 456,
+      "v0.3.9": 457,
       "v0.3.8": 1125,
       "v0.3.7": 44,
       "v0.3.6": 26,
@@ -30,7 +30,7 @@
     },
     "by_format": {
       "rpm": 109,
-      "portable": 244,
+      "portable": 245,
       "dmg": 286,
       "appimage": 284,
       "deb": 198,
@@ -56,7 +56,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "portable",
-          "download_count": 73,
+          "download_count": 74,
           "size": 3985939
         },
         {
