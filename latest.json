@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "captured_at": "2026-12-31T14:25:41.767Z",
+  "captured_at": "2027-01-01T14:53:11.192Z",
   "source": "github-releases",
   "repo": "nucket/NekoAI",
   "totals": {
-    "all": 1879,
+    "all": 1885,
     "by_os": {
-      "linux": 591,
-      "windows": 1002,
-      "macos": 286
+      "linux": 592,
+      "windows": 1006,
+      "macos": 287
     },
     "by_arch": {
-      "x86_64": 1758,
+      "x86_64": 1764,
       "aarch64": 121
     },
     "by_version": {
-      "v0.3.9": 458,
+      "v0.3.9": 463,
       "v0.3.8": 1125,
       "v0.3.7": 44,
       "v0.3.6": 26,
@@ -24,18 +24,18 @@
       "v0.3.3": 20,
       "v0.3.2": 19,
       "v0.3.1": 24,
-      "v0.3.0": 47,
+      "v0.3.0": 48,
       "v0.2.0": 36,
       "v0.1.0": 29
     },
     "by_format": {
       "rpm": 109,
-      "portable": 245,
-      "dmg": 286,
-      "appimage": 284,
+      "portable": 246,
+      "dmg": 287,
+      "appimage": 285,
       "deb": 198,
-      "nsis": 323,
-      "msi": 434
+      "nsis": 325,
+      "msi": 435
     }
   },
   "releases": [
@@ -56,7 +56,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "portable",
-          "download_count": 74,
+          "download_count": 75,
           "size": 3985939
         },
         {
@@ -72,7 +72,7 @@
           "os": "linux",
           "arch": "x86_64",
           "format": "appimage",
-          "download_count": 109,
+          "download_count": 110,
           "size": 85252600
         },
         {
@@ -88,7 +88,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "nsis",
-          "download_count": 132,
+          "download_count": 134,
           "size": 2967618
         },
         {
@@ -96,7 +96,7 @@
           "os": "macos",
           "arch": "x86_64",
           "format": "dmg",
-          "download_count": 34,
+          "download_count": 35,
           "size": 4838437
         },
         {
@@ -734,7 +734,7 @@
           "os": "windows",
           "arch": "x86_64",
           "format": "msi",
-          "download_count": 5,
+          "download_count": 6,
           "size": 4362240
         }
       ]
